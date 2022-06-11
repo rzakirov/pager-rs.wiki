@@ -7,7 +7,7 @@ The project consists of multiple parts:
 - **CRDT Arbitration**, the mechanism for syncing data between nodes
 - **Client API**, the pack of functions allowing connect from outside
 - **Server Wrapper**, some runner and APIs (might be GRPC) that allows to host in as a server and to communicate between nodes
-- **Dart SDK**, the package in dart that can be used in Flutter 
+- **Dart SDK**, the package written in Dart that can be used in Flutter 
 
 0.0.1 (Proof Of Work):
 
