@@ -8,3 +8,13 @@ The project consists of multiple parts:
 - **Client API**, the pack of functions allowing connect from outside
 - **Server Wrapper**, some runner and APIs (might be GRPC) that allows host in servers and communicate between nodes
 - **Dart SDK**, the package in dart that can be used in Flutter 
+
+0.0.1 (Proof Of Work):
+
+Able to:
+- Set an integer value
+- Get an integer value by key
+- Resolve a concurrent update without conflict
+- Resolve a concurrent update with conflict (Last-Write-Win)
+- Communicate locally
+- Run in mobile app in Flutter (both iOS and Android) and get/set integer values 
