@@ -9,7 +9,9 @@ The project consists of multiple parts:
 - **Server Wrapper**, some runner and APIs (might be GRPC) that allows to host in as a server and to communicate between nodes
 - **Dart SDK**, the package written in Dart that can be used in Flutter 
 
-0.0.1 (Proof Of Work):
+**0.0.1** (Proof Of Work):
+
+This version is not required to be safe, just need to have enough functionality to prove the full work circle.
 
 Able to:
 - Set an integer value
@@ -18,3 +20,22 @@ Able to:
 - Resolve a concurrent update with conflict (Last-Write-Win)
 - Communicate locally
 - Run in mobile app in Flutter (both iOS and Android) and get/set integer values 
+
+
+**Storage Engine**
+internal methods:
+
+`getLog(): Log[]` - return all log records
+
+`writeLog(Log[])` - write all log records
+
+`getValues(): Value[]` - get all values
+
+`writeValues(Log[])` - write all values
+
+
+
+
+
+
+
